@@ -1,0 +1,50 @@
+{
+    "name": "survos/ai-reducto-platform",
+    "description": "Reducto document parsing (PDF and image OCR with layout) as a Symfony AI platform bridge",
+    "license": "MIT",
+    "type": "library",
+    "keywords": [
+        "ai",
+        "bridge",
+        "ocr",
+        "pdf",
+        "platform",
+        "reducto"
+    ],
+    "authors": [
+        {
+            "name": "Tac Tacelosky",
+            "email": "tacman@gmail.com"
+        },
+        {
+            "name": "Symfony Community",
+            "homepage": "https://symfony.com/contributors"
+        }
+    ],
+    "require": {
+        "php": "^8.4",
+        "symfony/ai-platform": "^1.0@beta",
+        "symfony/http-client": "^7.3|^8.0",
+        "symfony/mime": "^7.3|^8.0"
+    },
+    "require-dev": {
+        "phpstan/phpstan": "^2.1",
+        "phpstan/phpstan-phpunit": "^2.0",
+        "phpunit/phpunit": "^11.5.53"
+    },
+    "minimum-stability": "stable",
+    "autoload": {
+        "psr-4": {
+            "Survos\\Ai\\Reducto\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Survos\\Ai\\Reducto\\Tests\\": "tests/"
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "prefer-stable": true
+}
